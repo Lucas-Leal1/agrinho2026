@@ -1,0 +1,89 @@
+html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sementes do Bem - Saúde e Comunidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Acessibilidade: Link para pular direto para o conteúdo principal -->
+    <a href="#conteudo-principal" class="sr-only-focusable">Pular para o conteúdo principal</a>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">Sementes do Bem</div>
+            
+            <!-- Barra de Acessibilidade -->
+            <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+                <button id="btn-increase-font" aria-label="Aumentar tamanho do texto">A+</button>
+                <button id="btn-decrease-font" aria-label="Diminuir tamanho do texto">A-</button>
+                <button id="btn-contrast" aria-label="Alternar alto contraste">
+                    <span class="icon" aria-hidden="true">◑</span> Alto Contraste
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <!-- Hero Section -->
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-content scroll-reveal">
+                <h1 id="hero-title">Cultivando saúde e fortalecendo comunidades</h1>
+                <p>Unimos pessoas através da agricultura urbana sustentável e da alimentação consciente.</p>
+                <a href="#projetos" class="btn-primary">Conheça Nossos Projetos</a>
+            </div>
+        </section>
+
+        <!-- Seção Dinâmica de Projetos (Cards via JS) -->
+        <section id="projetos" class="projects-section" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title" class="scroll-reveal">Nossos Projetos</h2>
+                <div id="projects-grid" class="grid-container scroll-reveal">
+                    <!-- Inserido dinamicamente pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos (Carrossel) -->
+        <section class="carousel-section" aria-labelledby="carousel-title">
+            <div class="container">
+                <h2 id="carousel-title" class="scroll-reveal">O que diz a comunidade</h2>
+                
+                <div class="carousel-wrapper scroll-reveal">
+                    <div class="carousel-container" role="region" aria-live="polite" aria-label="Depoimentos dos membros">
+                        <div id="carousel-track" class="carousel-track">
+                            <!-- Inserido dinamicamente pelo JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-controls">
+                        <button id="prev-slide" aria-label="Depoimento anterior">❮</button>
+                        <button id="next-slide" aria-label="Próximo depoimento">❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Dúvidas Frequentes (FAQ/Acordeão) -->
+        <section class="faq-section" aria-labelledby="faq-title">
+            <div class="container">
+                <h2 id="faq-title" class="scroll-reveal">Dúvidas Frequentes</h2>
+                <div id="faq-accordion" class="accordion-container scroll-reveal">
+                    <!-- Inserido dinamicamente pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Sementes do Bem. Todos os direitos reservados. Focado em acessibilidade digital.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
